@@ -1,0 +1,9 @@
+cleaningIssue,count
+Original rows,2000
+Rows with invalid engagement metrics removed from engagement analysis,115
+Rows available for engagement analysis,1885
+Rows available for sentiment analysis,1644
+Missing language values replaced with Unknown,100
+Missing hashtags values replaced with blank text,160
+Invalid dates converted to missing,20
+Invalid sentiment scores converted to missing,21

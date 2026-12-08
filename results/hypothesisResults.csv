@@ -1,0 +1,4 @@
+hypothesis,testUsed,testStatistic,pValue,alpha
+Posts above 8 percent engagement are more likely to be viral,Chi square test of independence,449.81228892881177,7.92440608775451e-100,0.05
+Median engagement rate differs between platforms,Kruskal Wallis test,0.5178599090286298,0.9149505083431523,0.05
+Viral posts have higher absolute sentiment than non viral posts,Mann Whitney U test,294260.0,0.26024145553109235,0.05
